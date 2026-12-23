@@ -1,2 +1,2 @@
 # Mini-Project
-A financial EDA carried out on synthetic data.
+An EDA carried out on synthetic financial data.
